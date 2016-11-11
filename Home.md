@@ -2,4 +2,6 @@ Zaczynamy. Wiki ma służyć jako źródło wiedzy i przypominajka w zakresie wd
 
 Powinna być jakaś możliwość przeszukiwania, napiszemy tu o tym później.
 
-Tu przydałaby się lista artykułów.
+##Lista artykułów##
+
+- [[Instalacja raportów]].
