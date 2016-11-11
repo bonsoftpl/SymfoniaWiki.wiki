@@ -1,5 +1,7 @@
 Zaczynamy. Wiki ma służyć jako źródło wiedzy i przypominajka w zakresie wdrażania Symfonii. W wiki będziemy umieszczać artykuły na konkretne tematy i tam je rozwijać.
 
+Wiki powstała jako materiały firmy Bonsoft, ale zachęcam do korzystania i współtworzenia. Gdyby było brak uprawnień do edycji, proszę o kontakt na bonsoft@bonsoft.pl. Wcześniej trzeba [założyć konto](https://github.com/join) na Githubie.
+
 Powinna być jakaś możliwość przeszukiwania, napiszemy tu o tym później.
 
 ##Lista artykułów##
