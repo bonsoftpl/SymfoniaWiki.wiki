@@ -1,4 +1,6 @@
-#INSTALACJA DODATKOWYCH RAPORTÓW DO PROGRAMU SYMFONIA#
+#Instalacja raportów do programu Symfonia#
+
+Instrukcja na przykładzie Symfonii FK, w pozostałych jest analogicznie.
 
 1. Sprawdzić, w którym katalogu zainstalowany jest program FK. W tym celu trzeba kliknąć prawym przyciskiem myszy na ikonkę FK na pulpicie, a następnie odczytać pole Element docelowy. Przyjmijmy, że jest to katalog `C:\SYMFONIA`.
 
@@ -35,11 +37,3 @@ W Symfonii ERP wszystkie raporty są lokalne.
 - FK: lokalne `02LOKAL.DAT` w katalogu roku, globalne `02SYSTEM.DAT`
 - HM: tylko globalne, AMHM51PR.DAT
 - KD: tylko globalne, 41BASPRG.DAT
-
-
-
-
-Koniec instrukcji.
-Jarosław Czekalski, 26.09.2008.
-www.BONSOFT.pl
-
