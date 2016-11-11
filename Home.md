@@ -6,4 +6,10 @@ Jak przeszukiwać wiki? [[Szukaj]].
 
 ##Lista artykułów##
 
+###Merytoryczne###
+
 - [[Instalacja raportów]].
+
+###Obsługa wiki###
+- [[Szukaj]] - jak przeszukiwać wiki.
+- [[Wstawianie obrazków]]
