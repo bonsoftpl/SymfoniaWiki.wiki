@@ -2,7 +2,7 @@ Zaczynamy. Wiki ma służyć jako źródło wiedzy i przypominajka w zakresie wd
 
 Wiki powstała jako materiały firmy Bonsoft, ale zachęcam do korzystania i współtworzenia. Gdyby było brak uprawnień do edycji, proszę o kontakt na bonsoft@bonsoft.pl. Wcześniej trzeba [założyć konto](https://github.com/join) na Githubie.
 
-Powinna być jakaś możliwość przeszukiwania, napiszemy tu o tym później.
+Jak przeszukiwać wiki? [[Szukaj]].
 
 ##Lista artykułów##
 
