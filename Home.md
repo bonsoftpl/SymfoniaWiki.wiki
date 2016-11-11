@@ -8,7 +8,7 @@ Jak przeszukiwać wiki? [[Szukaj]].
 
 ###Merytoryczne###
 
-- [[Instalacja raportów]].
+- [[Instalacja raportów|instalacja-raportow]].
 
 ###Obsługa wiki###
 - [[Szukaj]] - jak przeszukiwać wiki.
