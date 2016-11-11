@@ -12,4 +12,4 @@ Jak przeszukiwać wiki? [[Szukaj]].
 
 ###Obsługa wiki###
 - [[Szukaj]] - jak przeszukiwać wiki.
-- [[Wstawianie obrazków]]
+- [[Wstawianie obrazków|wstawianie-obrazkow]]
