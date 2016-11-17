@@ -9,7 +9,7 @@ Jak przeszukiwać wiki? [[Szukaj]].
 ###Merytoryczne###
 
 - [[Instalacja raportów|instalacja-raportow]].
-- [[Katalog firmy]].
+- [[Katalog firmy|katalog-firmy]].
 - [[Emacs]].
 
 ###Obsługa wiki###
