@@ -10,6 +10,7 @@
 ##Spis treści##
 
 - [Standardowy Emacs](#standardowy-emacs)
+- [ediff-buffers](#ediff-buffers)
 - [Obsługa schowka](#obsługa-schowka-clipboard)
 - [Nasza konfiguracja](#nasza-konfiguracja)
 
