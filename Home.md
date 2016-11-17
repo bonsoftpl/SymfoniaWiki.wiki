@@ -19,5 +19,6 @@ Jak przeszukiwać wiki? [[Szukaj]].
 - [[Emacs]].
 
 ###Obsługa wiki###
+- [[Linki]]
 - [[Szukaj]] - jak przeszukiwać wiki.
 - [[Wstawianie obrazków|wstawianie-obrazkow]]
