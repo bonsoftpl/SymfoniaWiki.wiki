@@ -10,6 +10,7 @@
 ##Standardowy Emacs##
 
 ###Skróty klawiaturowe###
+
 - C-x C-F - otwarcie pliku
 - C-x C-s - zapisanie pliku
 - C-x k enter - zamknięcie pliku, w naszej konfiguracji 
@@ -34,7 +35,7 @@
 Polecenie `ediff-buffers` to właśnie rzecz, dla której warto używać Emacsa. Dodaje ono nowe skróty klawiaturowe. Skróty są aktywne, gdy aktywne jest to małe okienko *Type ? for help*. Rzeczywiście informacje o tych skrótach można uzyskać naciskając `?`.
 
 - `n`/`p` - następna/poprzednia różnica
-- `q` - zakończenie porównywania
+- `q y` - zakończenie porównywania
 - `a`/`b` - przeniesienie bieżącej zmiany z okna a/b do drugiego okna
 - `|` - zamiana układu poziom/pion
 - '##' - przejdź w tryb pomijania różnic w spacjach
@@ -43,4 +44,11 @@ Polecenie `ediff-buffers` wymaga, by emacs miał dostęp do programu `diff` z pa
 
 ##Nasza konfiguracja##
 
+Konfiguracja jest w pliku [init.el](https://github.com/bonsoftpl/SymfoniaWiki/blob/master/emacs/init.el). Plik ten należy wgrać do katalogu `%appdata%\.emacs.d` i zrestartować emacsa. Być może będzie pokazywał jakieś błędy, będę je musiał poprawić.
+
+- `C-F4` - zamknięcie pliku
+- `F5` - odświeżenie okna
+- `F6` - przejście do drugiego okienka
 - `C-c f` - pokazuje nazwę bieżącego pliku. `C-u C-c f` - kopiuje ją do schowka.
+
+Kompletna lista skrótów klawiaturowych naszej konfiguracji jest w pliku `init.el` w części *key bindings*.
