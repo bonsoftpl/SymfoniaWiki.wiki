@@ -13,7 +13,7 @@
 
 - C-x C-F - otwarcie pliku
 - C-x C-s - zapisanie pliku
-- C-x k enter - zamknięcie pliku, w naszej konfiguracji 
+- C-x k enter - zamknięcie pliku, w naszej konfiguracji `C-F4`
 - C-x 3 - podział na okna pionowo
 - C-x 2 - podział na okna poziomo
 - C-x 1 - tryb jednego okna
