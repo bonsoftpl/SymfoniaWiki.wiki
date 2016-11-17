@@ -1,1 +1,1 @@
-#Emacs#
+#Emacs - przydatne informacje#
