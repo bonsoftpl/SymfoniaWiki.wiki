@@ -7,6 +7,12 @@
 - C-x - Ctrl + x
 - C-x 3 - najpierw C-x, potem 3
 
+##Spis treści##
+
+- [Standardowy Emacs](#standardowy-emacs)
+- [Obsługa schowka](#obsługa-schowka-clipboard)
+- [Nasza konfiguracja](#nasza-konfiguracja)
+
 ##Standardowy Emacs##
 
 ###Skróty klawiaturowe###
