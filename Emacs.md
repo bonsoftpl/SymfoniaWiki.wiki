@@ -52,3 +52,7 @@ Konfiguracja jest w pliku [init.el](https://github.com/bonsoftpl/SymfoniaWiki/bl
 - `C-c f` - pokazuje nazwę bieżącego pliku. `C-u C-c f` - kopiuje ją do schowka.
 
 Kompletna lista skrótów klawiaturowych naszej konfiguracji jest w pliku `init.el` w części *key bindings*.
+
+##Obsługa schowka (clipboard)##
+
+Zupełnie inaczej niż w normalnych edytorach. Strzałki z shiftem nie działają. Na początku zaznaczenia naciskamy `C-space`. Potem chodzimy kursorem w dowolny sposób - po znaku, po linii, wyszukujemy - a zaznaczenie się rozszerza. Gdy mam zaznaczone to, co chcemy skopiować, naciskamy: 'M-w` - skopiuj lub `C-w` - wytnij. Wklejanie: `C-y`. Być może bez *naszej konfiguracji* te klawisze działają jakoś inaczej.
