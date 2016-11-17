@@ -8,8 +8,14 @@ Jak przeszukiwać wiki? [[Szukaj]].
 
 ###Merytoryczne###
 
+####Symfonia####
+
 - [[Instalacja raportów|instalacja-raportow]].
 - [[Katalog firmy|katalog-firmy]].
+- [[Kopia bezpieczeństwa, kopiowanie danych|kopia-bezpieczenstwa]]
+
+####Inne####
+
 - [[Emacs]].
 
 ###Obsługa wiki###
