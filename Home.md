@@ -12,7 +12,7 @@ Jak przeszukiwać wiki? [[Szukaj]].
 
 - [[Instalacja raportów|instalacja-raportow]].
 - [[Katalog firmy|katalog-firmy]].
-- [[Kopia bezpieczeństwa, kopiowanie danych|kopia-bezpieczenstwa]]
+- [[Kopia bezpieczeństwa, kopiowanie danych|kopia-bezpieczenstwa]].
 
 ####Inne####
 
