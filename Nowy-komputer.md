@@ -4,6 +4,7 @@
 - `instal\symfonia`
 - `instal\tools`
 - `instal\microsoft`
+- `pub` - udostępnić w sieci
 - `symfonia\fk\270` itp. - wersja 2017 Symfonia FK
 - `symfonia\raporty\std\fk\fkp270` itp. - wszystkie raporty standardowe z FK 2017, zrobione eksportem raportów
 - `symfonia\danefirm` - bazy nad którymi się pracuje, usuwać po zakończeniu pracy
