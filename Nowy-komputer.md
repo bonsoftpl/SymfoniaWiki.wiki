@@ -15,3 +15,10 @@
     - `%userprofile%\`[.mucommander](https://github.com/bonsoftpl/SymfoniaWiki/tree/master/mucommander/.mucommander), zamienić `D:\Program_files` na `c:\programy`
     - skrót na pulpicie
 1. emacs do `programy\emacs`. Sprawdzić, czy C-m w mu otwiera pliki.
+1. ant
+1. gradle
+1. Mozilla Firefox
+1. Eset Antywirus
+1. Pervasive
+1. git
+
