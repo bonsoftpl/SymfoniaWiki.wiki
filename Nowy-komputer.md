@@ -23,6 +23,7 @@
 1. Pervasive
 1. git
 1. v filezilla client
+1. TightVNC client
 
 ####Lenovo####
 
