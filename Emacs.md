@@ -29,6 +29,7 @@
 - M-S-1 - wykonanie jakiegoś polecenia, np. `dir`. Gdy wynik jest długi, wyjdzie w osobnym oknie. Gdy jest krótki, ukaże się tylko na chwilę, a dostępny będzie w oknie komunikatów (`switch-to-messages-buffer`).
 - C-s - wyszukiwanie
 - M-S-5 - interaktywna zamiana ciągu znaków (później `y` zamiana, `n` następne bez zamiany, `!` zamiana wszystkich).
+- C-g - anulowanie, czyli zamiast naciskać ESC najlepiej C-g parę razy do skutku
 
 ###Polecenia z M-x###
 
