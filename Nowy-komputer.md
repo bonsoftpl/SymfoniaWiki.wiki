@@ -21,4 +21,8 @@
 1. Eset Antywirus
 1. Pervasive
 1. git
-1. filezilla client
+1. v filezilla client
+
+####Lenovo####
+
+1. wyłączyć ten głupi tryb klawiszy funkcyjnych - F6 ma być F6
