@@ -58,6 +58,7 @@ Konfiguracja jest w pliku [init.el](https://github.com/bonsoftpl/SymfoniaWiki/bl
 - `F5` - odświeżenie okna
 - `F6` - przejście do drugiego okienka
 - `C-c f` - pokazuje nazwę bieżącego pliku. `C-u C-c f` - kopiuje ją do schowka.
+- `C-z` - undo
 
 Kompletna lista skrótów klawiaturowych naszej konfiguracji jest w pliku `init.el` w części *key bindings*.
 
