@@ -1,0 +1,11 @@
+muCommander to taki Norton Commander, Total Commander. Napisany w javie, a więc możliwy do uruchomienia i na Windows i na Linuksie.
+
+Wyszukuje pliki bezpośrednio po wpisaniu liter.
+
+## Skróty klawiaturowe ##
+
+Niektóre z tych skrótów działają tylko w [naszej konfiguracji](Nowy-komputer#konfiguracja-instalcja).
+
+- `C-g` - przejście do paska adresu, skąd można skopiować nazwę folderu
+- `A-S-c` - skopiowanie nazwy bieżącego pliku do schowka
+- `C-S-t` - otwarcie terminala w bieżącym katalogu
