@@ -11,7 +11,7 @@
 
 ###Konfiguracja, instalcja###
 1. Java najnowsza 32-bitowa
-1. mucommander
+1. [[muCommander]]
     - `programy\mucommander` <- D:\Program_Files\muCommander\muCommander.jar
     - `%userprofile%\`[.mucommander](https://github.com/bonsoftpl/SymfoniaWiki/tree/master/mucommander/.mucommander), zamienić `D:\Program_files` na `c:\programy`
     - skrót na pulpicie
