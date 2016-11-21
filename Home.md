@@ -17,6 +17,7 @@ Jak przeszukiwać wiki? [[Szukaj]].
 ####Inne####
 
 - [[Emacs]].
+- [[Pervasive]].
 
 ###Specyficzne dla Bonsoft###
 
