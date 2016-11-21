@@ -1,0 +1,1 @@
+#Pervasive - przydatne informacje#
