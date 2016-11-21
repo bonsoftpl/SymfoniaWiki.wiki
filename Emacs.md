@@ -14,6 +14,10 @@
 - [Obsługa schowka](#obsługa-schowka-clipboard)
 - [Nasza konfiguracja](#nasza-konfiguracja)
 
+##Instalacja##
+
+- Zainstalować gnuwin32 grep i diffutils do tego samego katalogu co emacs. Wtedy będzie działać polecenie grep w emacsie.
+
 ##Standardowy Emacs##
 
 ###Skróty klawiaturowe###
