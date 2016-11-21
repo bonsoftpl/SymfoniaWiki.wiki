@@ -16,7 +16,7 @@
 
 ##Instalacja##
 
-- Zainstalować gnuwin32 grep i diffutils do tego samego katalogu co emacs. Wtedy będzie działać polecenie grep w emacsie.
+- Zainstalować gnuwin32 grep i diffutils do tego samego katalogu co emacs (czyli `C:\programy\emacs`, nie `GnuWin32`!). Wtedy będzie działać polecenie grep w emacsie.
 
 ##Standardowy Emacs##
 
