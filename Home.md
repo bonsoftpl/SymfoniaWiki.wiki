@@ -18,6 +18,10 @@ Jak przeszukiwać wiki? [[Szukaj]].
 
 - [[Emacs]].
 
+###Specyficzne dla Bonsoft###
+
+- [[Raporty na serwerze]]
+
 ###Obsługa wiki###
 - [[Linki|linki-wiki]]
 - [[Szukaj]] - jak przeszukiwać wiki.
