@@ -9,3 +9,4 @@ Niektóre z tych skrótów działają tylko w [naszej konfiguracji](Nowy-kompute
 - `C-g` - przejście do paska adresu, skąd można skopiować nazwę folderu
 - `A-S-c` - skopiowanie nazwy bieżącego pliku do schowka
 - `C-S-t` - otwarcie terminala w bieżącym katalogu
+- `Ctrl-E` - otwiera w drugim oknie lokalizacje okna aktywnego
