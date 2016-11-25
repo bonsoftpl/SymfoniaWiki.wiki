@@ -35,3 +35,9 @@ Plik raportu zapisaliśmy na dysku albo spod edytora raportów Symfonii, albo pr
     - **Pisane od zera** można od razu przegrać do katalogu `new\gotowe`. Ewentualnie w przypadku raportów sprzedawanych seryjnie warto sprawdzić, czy nie posiadamy nowszej wersji raportu i wtedy wgrać nowszą wersję. Raporty seryjne zazwyczaj mamy w katalogu `kom` w naszych źródłach. Inne często używane zestawy seryjne to przelewy (np. `przelMB1.sci` + wiele innych) lub import wyciągów bankowych (`impwb.sc` + wiele innych).
 
     - Przerabiane traktujemy dalszą częścią procedury.
+
+1. Określamy źródłową nazwę pliku raportu i wersję programu Symfonia, z którego pochodzi. Najczęściej wyjaśniają to komentarze w początkowej części pliku, np. `wersja 091 nota.sci`.
+
+1. W dalszej części założymy, że pracujemy nad plikiem `nota.scu`, który stanowi przeróbkę pliku `nota.sci` z wersji `FK001`.
+
+1. Dokonujemy porównania pliku `old\nota.scu` z plikiem `std001\nota.sci`. Sprawdzamy czy znaczniki `//BS` są umieszczone przy wszystkich zmianach, być może dodajemy je gdzieś. Przy okazji upewniamy się, że raport rzeczywiście oparty jest na takim a takim pierwowzorze z takiej a takiej wersji. Jeżeli widzimy dużo różnic nieopisanych przez `//BS`, to być może źle określiliśmy źródło przeróbki. Znacznik `//BS` (BS jak Bonsoft) powinien być umieszczony przy wszystkich modyfikacjach raportu źródłowego.
