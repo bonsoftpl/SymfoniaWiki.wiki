@@ -14,6 +14,7 @@ Jak przeszukiwać wiki? [[Szukaj]].
 - [[Katalog firmy|katalog-firmy]].
 - [[Kopia bezpieczeństwa, kopiowanie danych|kopia-bezpieczenstwa]].
 - [[Upgrade|upgrade-symfonii]]
+- [[Dostosowanie raportów własnych do nowej wersji|dostosowanie-raportow]]
 
 ####Inne####
 
