@@ -1,3 +1,5 @@
+Opisana procedura dla programu FK, ale na pozostałych jest podobnie. Dla Kadr i Płac niektóre fragmenty są bardziej rozbudowane.
+
 ###Warunki wstępne###
 
 - numer seryjny klienta, dla wszystkich firm
