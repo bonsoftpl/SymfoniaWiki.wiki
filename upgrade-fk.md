@@ -1,0 +1,48 @@
+###Warunki wstępne###
+
+- numer seryjny klienta, dla wszystkich firm
+- dwarf
+- instalka najnowsza na dany dzień
+- instalki pośrednie przy upgradzie ze starej wersji
+- raporty korygujące
+- być może aktualna wersja raportów do generowania przelewów
+- sprawdzenie w bazie klientów (na razie lokalnie u Jarka), czy są jakieś uwagi odnośnie środowiska klienta
+- instalka integracji (rzadko)
+- Symfonia 2.0 - czy wśród komputerów pod Symfonię nie ma XP albo 2003
+
+###Przebieg instalacji###
+
+1. Kopia bezpieczeństwa z poziomu aplikacji. To ważne z jeszcze jednego powodu: upewni nas, że pliki nie są zablokowane.
+1. Kopia katalogu programu i katalogów danych (wszystkie firmy)
+1. Sprawdzamy, jakie raporty niestandardowe - osobno lokalne (wybrać bieżący rok!), osobno globalne. Sugerowane zapisanie wszystkich tych plików w katalogu raportów własnych. Zakładamy, że pliki w katalogu raportów własnych mogą nie być aktualne, dlatego warto je zapisać tuż przed instalacją.
+1. Poszukać pliku z informacjami o konfiguracji specyficznej dla klienta
+1. Jeżeli wymagana jest wersja pośrednia, to instalujemy takie wersje gdzieś z boku:
+1. 2008 2009.1 2010 2010.1 111 20a 130a 131c 131e 140d 150c
+1. Alternatywnie robimy konwersję na laptopie, ale trzeba pamiętać, że kopia bezpieczeństwa z programu Symfonia nie zawsze zawiera komplet plików. Trzeba więc mieć pełną kopię katalogu.
+1. Czyścimy katalog instalacyjny FK:
+    - usuwamy katalog `demo_fk`
+    - usuwamy katalog `Dokumentacja`, chyba że są tam jakieś pliki do raportów własnych - te należy oszczędzić
+    - usuwamy katalogi `raporty/cnv`, `raporty/template`, `raporty/fk/arch` oraz ewentualne pliki w katalogu raporty. Ostatecznie zostanie nam katalog raporty, a w nim `fk`
+    - usuwamy katalog `SBI`
+    - katalog `Szablon` zostawiamy, mogą w nim być niestandardowe szablony
+    - usuwamy katalog `zakladka`
+    - usuwamy pliki z katalogu instalacyjnego, oprócz:
+      `bonsoft.ini`
+      (ewentualnie) `install.ini`
+      inne, jeżeli zobaczmy coś niestandardowego
+1. Instalacja na pierwszym stanowisku
+1. Konwersja baz danych, nie zawadzi jeszcze zrobić backupu z aplikacji tuż przez konwersją
+1. Instalacja na pozostałych stanowiskach
+1. Instalacja integracji na komputerach z niej korzystających - z integracji korzysta się bardzo rzadko i tak naprawdę zamiast integracji można zainstalować po prostu stanowisko FK. Integracja to dostęp do bazy FK z innego programu, np. Faktura.
+1. Test importu specjalnego
+1. Wgranie raportów korygujących, czyli np. `bilank.scw` do FKP150c.
+1. Czy nie ma jakichś innych kroków instalacyjnych w katalogu instalacyjnym? Suplementy? Pliki do wgrania?
+1. Test deklaracji, np. VAT-7, sprawdzenie czy było coś dostosowane na starej wersji i musi tak samo działać na nowej
+1. Test edeklaracji - czy wchodzą do programu e-Deklaracje
+1. Zainstalować i skonfigurować wysyłkę JPK, wygenerować plik i sprawdzić, czy widzi podpis.
+1. Dostosowanie raportów niestandardowych do nowej wersji programu. Pliki sprzed procesu dostosowania do nowej wersji zapisujemy w podkatalogu raportów własnych, oznaczonego numerem poprzedniej wersji. Aktualne pliki będziemy mieli w katalogu raportów własnych.
+1. Test raportów własnych
+1. Wykonanie kopii bezpieczeństwa, może być z aplikacji. Chodzi o to, żeby mieć przynajmniej jeden egzemplarz kopii z aktualnej wersji programu, na wypadek problemów z systemem zabezpieczeń (błąd 801).
+1. Opowiedzenie o najważniejszych zmianach
+1. Zgłoszenie aktywacyjne rejestracja@symfonia.pl
+1. Zapis aktualnego stanu aktywacji w [pliku z aktywacjami](https://docs.google.com/spreadsheets/d/1p7QNt6HwVAkfPPJL9oqaW2HB49PNeJYXtsSz84Nlsfg/edit?usp=sharing)
