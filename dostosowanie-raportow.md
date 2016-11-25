@@ -40,4 +40,16 @@ Plik raportu zapisaliśmy na dysku albo spod edytora raportów Symfonii, albo pr
 
 1. W dalszej części założymy, że pracujemy nad plikiem `nota.scu`, który stanowi przeróbkę pliku `nota.sci` z wersji `FK001`.
 
-1. Dokonujemy porównania pliku `old\nota.scu` z plikiem `std001\nota.sci`. Sprawdzamy czy znaczniki `//BS` są umieszczone przy wszystkich zmianach, być może dodajemy je gdzieś. Przy okazji upewniamy się, że raport rzeczywiście oparty jest na takim a takim pierwowzorze z takiej a takiej wersji. Jeżeli widzimy dużo różnic nieopisanych przez `//BS`, to być może źle określiliśmy źródło przeróbki. Znacznik `//BS` (BS jak Bonsoft) powinien być umieszczony przy wszystkich modyfikacjach raportu źródłowego.
+1. Dokonujemy porównania pliku `old\nota.scu` z plikiem `std001\nota.sci`. Sprawdzamy czy znaczniki `//BS` są umieszczone przy wszystkich zmianach, być może dodajemy je gdzieś. Przy okazji upewniamy się, że raport rzeczywiście oparty jest na takim a takim pierwowzorze, z takiej a takiej wersji. Jeżeli widzimy dużo różnic nieopisanych przez `//BS`, to być może źle określiliśmy źródło przeróbki. Znacznik `//BS` (BS jak Bonsoft) powinien być umieszczony przy wszystkich modyfikacjach raportu źródłowego.
+
+1. Robimy diff `std001/nota.sci` z `std999/nota.sci`, czyli porównujemy raporty oryginalne pomiędzy wersjami. Najlepiej, gdyby okazało się, że Sage nie wprowadził zmian w tym raporcie. Wtedy jesteśmy gotowi, bo wystarczy skopiować nasz plik do `new\gotowe`. Jeżeli Sage wprowadził zmiany, to my również musimy wprowadzić te zmiany w naszym zmodyfikowanym raporcie. Poświęcone temu są kolejne punkty procedury.
+
+1. Przygotowujemy wstępny plik z raportem dla nowej wersji i umieszczamy go w `new\gotowe\nota.scu`. Analiza poprzednich diffów kieruje nas ku jednej z dwóch alternatywnych dróg. Albo w pliku tym umieszczamy stary plik `nota.scu`, albo raport oryginalny `nota.sci` z nowej Symfonii. Opiszemy tutaj drugi scenariusz, zakładamy więc, że w pliku `new\gotowe\nota.scu` mamy plik `std999\nota.sci`.
+
+1. Wprowadzamy zmiany w nagłówku raportu i w liniach początkowych - zgodnie z plikiem `old\nota.scu`. Aktualizujemy numer wersji, gdyż teraz naszym pierwowzorem jest wersja `999`.
+
+2. Robimy diffa `old\nota.scu` z `new\gotowe\nota.scu`. Widzimy wszystkie modyfikacje raportu oryginalnego pomieszane z modyfikacjami, które wykonał Sage. Wyławiamy nasze zmiany (dzięki znacznikowi `//BS`) i przenosimy je do nowego pliku. Oczywiście nie zawsze zmiany przenosi się wprost, czasem wymagane są skomplikowane przeróbki kodu zmierzające do tego, by nasze stare zmiany połączyć ze zmianami w Sage. A czasami z niektórych zmian rezygujemy. Może są niepotrzebne na nowej wersji, a może już są niepotrzebne klientowi.
+
+1. Po wprowadzeniu wszystkich koniecznych zmian //BS mamy plik, który powinien działać na nowej wersji Symfonii. Musimy go wypróbować. Zobaczyć, czy daje takie same efekty jak ten sam raport na starej wersji programu. Plików `sci` nie jesteśmy w stanie przetestować oddzielnie, robimy to więc wraz z raportem głównym, np. *Nota odsetkowa Klient* - po przetworzeniu wszystkich plików składających się na dany raport.
+
+    W skomplikowanych sytuacjach można na koniec porównać pliki `old\nota.scu` z `new\gotowe\nota.scu`. Powinniśmy zobaczyć te same zmiany, które widać w diffie `std001\nota.sci` i `std999\nota.sci`.
