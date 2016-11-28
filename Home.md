@@ -25,6 +25,7 @@ Jak przeszukiwać wiki? [[Szukaj]].
 ###Specyficzne dla Bonsoft###
 
 - [[Raporty na serwerze]]
+- [[Wystawianie faktur]]
 
 ###Obsługa wiki###
 - [[Linki|linki-wiki]]
