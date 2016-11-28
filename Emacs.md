@@ -39,7 +39,7 @@
 
 - `auto-revert-mode` - automatyczne odświeżanie pliku, np. pliku z wyeksportowanymi danymi
 - `ediff-buffers` - porównanie 2 plików. Najlepiej, żeby były oba otwarte w trybie 2-okienkowym, wtedy wystarczy 2 razy enter i porównają się właśnie te 2 pliki
-- `grep` - potężne narzędzie doskonale zintegrowane z emacsem. Przeszukuje bieżący katalog (`-r` - z podkatalogami) w poszukiwaniu łańcucha znaków. Wypisuje wszystkie trafienia i pozwala szybko przejść do edycji plików z trafieniami. Wymaga zainstalowania *GnuWin32 grep* do katalogu emacsa.
+- `grep` - potężne narzędzie doskonale zintegrowane z emacsem. Przeszukuje bieżący katalog (`-r` - z podkatalogami) w poszukiwaniu łańcucha znaków. Wypisuje wszystkie trafienia i pozwala szybko przejść do edycji plików z trafieniami. Wymaga zainstalowania *GnuWin32 grep* do katalogu emacsa. Najpierw wpisujemy grep i enter potem wyszukiwany ciąg pauza *
 - `switch-to-messages-buffer` - przejście do okna komunikatów. W oknie komunikatów znajdziemy czasem wyniki poleceń, które wykonywaliśmy. W naszej konfiguracji `C-c m`.
 
 ###ediff-buffers###
