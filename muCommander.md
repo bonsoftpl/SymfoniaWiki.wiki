@@ -10,6 +10,7 @@ Niektóre z tych skrótów działają tylko w [naszej konfiguracji](Nowy-kompute
 - `M-2` - recent locations
 - `C-d` lub - `M-4` - lista zakładek (zapamiętanych folderów)
 - `C-g` - przejście do paska adresu, skąd można skopiować nazwę folderu, albo wkleić
+- `C-l` - otwarcie Eksploratora Windows w bieżącym folderze
 - `A-S-c` - skopiowanie nazwy bieżącego pliku do schowka
 - `C-S-t` - otwarcie terminala w bieżącym katalogu
 - `Ctrl-E` - otwiera w drugim oknie lokalizacje okna aktywnego
