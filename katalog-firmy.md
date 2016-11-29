@@ -12,3 +12,5 @@ W pliku `AMXX.INI` należy odnaleźć sekcje *Lista firm* oraz *Katalogi firm*. 
     firma2=R:\fk\demo_fk\
 
 Bardzo stare wersji Symfonii nie korzystały z katalogu %appdata%, tylko z katalogu `Windows`. Wtedy najczęściej można było znaleźć pliki poprzez *Start / Uruchom / amfk.ini*.
+
+Zmiana skrótu nazwy firmy w HM. Do tej zmiany służy specjalny raport (Raporty - System - Pomocnicze - Zmiana skrótu firmy). Wystarczy go wykonać i wpisać nową nazwę skrótu.
