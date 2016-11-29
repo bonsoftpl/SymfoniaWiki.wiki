@@ -14,4 +14,4 @@ Niektóre z tych skrótów działają tylko w [naszej konfiguracji](Nowy-kompute
 - `A-S-c` - skopiowanie nazwy bieżącego pliku do schowka
 - `C-S-t` - otwarcie terminala w bieżącym katalogu
 - `Ctrl-E` - otwiera w drugim oknie lokalizacje okna aktywnego
-- 'Shift-F6' - zmiana nazwy pliku / katalogu
+- `Shift-F6` - zmiana nazwy pliku / katalogu
