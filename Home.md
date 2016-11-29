@@ -11,7 +11,7 @@ Jak przeszukiwać wiki? [[Szukaj]].
 ####Symfonia####
 
 - [[Instalacja raportów|instalacja-raportow]].
-- [[Katalog firmy|katalog-firmy]].
+- [[Katalog firmy|Katalog-firmy]].
 - [[Kopia bezpieczeństwa, kopiowanie danych|kopia-bezpieczenstwa]].
 - [[Upgrade|upgrade-symfonii]]
 - [[Dostosowanie raportów własnych do nowej wersji|dostosowanie-raportow]]
