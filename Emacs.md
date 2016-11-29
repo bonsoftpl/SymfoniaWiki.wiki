@@ -55,7 +55,7 @@ Polecenie `ediff-buffers` to właśnie rzecz, dla której warto używać Emacsa.
 
 Polecenie `ediff-buffers` wymaga, by emacs miał dostęp do programu `diff` z pakietu *GnuWin32*. 
 Najprościej osiągnąć to wypakowując/instalując *GnuWin32 diff* do tego samego katalogu, co emacs.
-- Najpierw wpisujemy grep i enter potem wyszukiwany ciąg pauza.
+- Najpierw wpisujemy grep i enter potem wyszukiwany ciąg pauza i gwiazdka.
 
 ##Nasza konfiguracja##
 
