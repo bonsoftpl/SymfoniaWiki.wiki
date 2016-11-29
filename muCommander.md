@@ -9,7 +9,7 @@ Niektóre z tych skrótów działają tylko w [naszej konfiguracji](Nowy-kompute
 - `C-pgup` - przejście katalog wyżej
 - `M-2` - recent locations
 - `C-d` lub - `M-4` - lista zakładek (zapamiętanych folderów)
-- `C-g` - przejście do paska adresu, skąd można skopiować nazwę folderu
+- `C-g` - przejście do paska adresu, skąd można skopiować nazwę folderu, albo wkleić
 - `A-S-c` - skopiowanie nazwy bieżącego pliku do schowka
 - `C-S-t` - otwarcie terminala w bieżącym katalogu
 - `Ctrl-E` - otwiera w drugim oknie lokalizacje okna aktywnego
