@@ -15,7 +15,7 @@ Jak przeszukiwać wiki? [[Szukaj]].
 - [[Kopia bezpieczeństwa, kopiowanie danych|kopia-bezpieczenstwa]].
 - [[Upgrade|upgrade-symfonii]]
 - [[Dostosowanie raportów własnych do nowej wersji|dostosowanie-raportow]]
-- [[inne ważne informacje|inne-ważne informacje]]
+- [[Inne ważne informacje|inne ważne informacje]]
 
 ####Inne####
 
