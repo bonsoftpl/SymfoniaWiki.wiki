@@ -16,6 +16,7 @@ Jak przeszukiwać wiki? [[Szukaj]].
 - [[Upgrade|upgrade-symfonii]]
 - [[Dostosowanie raportów własnych do nowej wersji|dostosowanie-raportow]]
 - [[Inne ważne informacje|inne ważne informacje]]
+- [[Znane błędy|znane-bledy]]
 
 ####Inne####
 
