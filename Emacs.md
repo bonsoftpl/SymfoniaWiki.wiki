@@ -53,7 +53,8 @@ Polecenie `ediff-buffers` to właśnie rzecz, dla której warto używać Emacsa.
 - `|` - zamiana układu poziom/pion
 - '##' - przejdź w tryb pomijania różnic w spacjach
 
-Polecenie `ediff-buffers` wymaga, by emacs miał dostęp do programu `diff` z pakietu *GnuWin32*. Najprościej osiągnąć to wypakowując/instalując *GnuWin32 diff* do tego samego katalogu, co emacs.
+Polecenie `ediff-buffers` wymaga, by emacs miał dostęp do programu `diff` z pakietu *GnuWin32*. 
+Najprościej osiągnąć to wypakowując/instalując *GnuWin32 diff* do tego samego katalogu, co emacs.
 
 ##Nasza konfiguracja##
 
