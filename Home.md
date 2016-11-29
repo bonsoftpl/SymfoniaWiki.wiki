@@ -10,7 +10,7 @@ Jak przeszukiwać wiki? [[Szukaj]].
 
 ####Symfonia####
 
-- [[Instalacja raportów|instalacja-raportow]].
+- [[Instalacja raportów|instalacja raportow]].
 - [[Katalog firmy|Katalog-firmy]].
 - [[Kopia bezpieczeństwa, kopiowanie danych|kopia-bezpieczenstwa]].
 - [[Upgrade|upgrade-symfonii]]
