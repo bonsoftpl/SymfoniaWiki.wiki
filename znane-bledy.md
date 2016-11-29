@@ -1,1 +1,1 @@
-- [[Błąd 26 przy zakładaniu indeksu dataokr|blad-26-indeks-dataokr]]
+- [[FKP265a: Błąd 26 przy zakładaniu indeksu dataokr|blad-26-indeks-dataokr]]
