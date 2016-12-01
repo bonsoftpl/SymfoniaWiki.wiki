@@ -37,3 +37,17 @@ W Symfonii ERP wszystkie raporty są lokalne.
 - FK: lokalne `02LOKAL.DAT` w katalogu roku, globalne `02SYSTEM.DAT`
 - HM: tylko globalne, AMHM51PR.DAT
 - KD: tylko globalne, 41BASPRG.DAT
+
+## Rozwiązywanie problemów ##
+
+### Program nie daje komunikatu o wykryciu raportów ###
+
+Raporty zostały wgrane do złego katalogu. Należy jeszcze raz sprawdzić, jaki jest właściwy katalog na pliki raportów (punkty 1 i 2).
+
+### Program wczytuje raporty, a jednak nie ma ich w programie ###
+
+W katalogu `RAPORTY` tworzy się plik `raporty.txt`. Tam mogą być jakieś komunikaty o błędach dotyczących ostatniej operacji automatycznego wczytywania raportów.
+
+### Ręczna aktualizacja ###
+
+Jeżeli automat zawodzi, możemy spróbować ręcznej aktualizacji raportów. Każdy program ma gdzieś raport **Aktualizacja raportów**, który pozwala ręcznie wskazać katalog z plikami raportów (tylko nie wskazujmy naszego oryginalnego katalogu, lecz katalog `RAPORTY\FK`). Taki ręcznie uruchomiony raport podaje komunikaty o błędach, jeżeli takie wystąpiły.
