@@ -1,1 +1,1 @@
-Potrzebne jest 14 plików raportów. Ważny jest "PRZELMB1.SCI".  Instalujemy wszystkie. 
+Potrzebne jest 14 plików raportów (trzeba mieć je ze sobą). Ważny jest "PRZELMB1.SCI". Edytujemy go pod konkretnego klienta. Na przykład "#define ELIXIR" należy odkomentować (tu ustawiamy format przelewów dla konkretnego banku).    Instalujemy wszystkie. 
