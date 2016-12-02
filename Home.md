@@ -10,6 +10,7 @@ Jak przeszukiwać wiki? [[Szukaj]].
 
 ####Symfonia####
 
+- [[Aktywacja Symfonia Start|aktywacja-start]].
 - [[Instalacja raportów|instalacja raportów]].
 - [[Katalog firmy|Katalog-firmy]].
 - [[Kopia bezpieczeństwa, kopiowanie danych|kopia-bezpieczenstwa]].
