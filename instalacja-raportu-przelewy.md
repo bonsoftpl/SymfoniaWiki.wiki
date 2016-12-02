@@ -1,0 +1,1 @@
+Potrzebne jest 14 plików raportów. Ważny jest "PRZELMB1.SCI".  Instalujemy wszystkie. 
