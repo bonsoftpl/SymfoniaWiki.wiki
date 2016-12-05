@@ -13,3 +13,4 @@ Jeżeli ktoś ma wersję 9.5 lub nowszą, to nie robimy upgrade'u. I tak wszystk
 - Na serwerze instalujemy Workgroup
 - Na stacjach roboczych instalujemy Client
 - Na serwerze trzeba aktywować (License Administratora). Każdy klient ma swój numer licencji, wydawany przez Sage bezpłatnie do Symfonii 2.0.
+- Stare wersje Workgroup nie miały instalki typu klient. Wtedy na stacji roboczej instalujemy Workgroup, ale musimy go skonfigurować. Główny element konfiguracji to przełączenie w Microkernel Router parametru *Local* na nie. Konfigurujemy przez Pervasive/Actian Control Center. Na win10 naciska się win i wpisuje *center*.
