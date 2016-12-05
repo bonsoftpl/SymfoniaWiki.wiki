@@ -3,3 +3,13 @@
 2. Instalujemy jako usługa (service).
 3. Symfonia od wersji 2016.5 (Symfonia 2.0) wymaga zainstalowanego Pervasive-a.
 4. "License Administrator" z Pervasiva pozwala sprawdzić kiedy wygasa licencja.
+
+#Upgrade Pervasive'a#
+
+Jeżeli ktoś ma wersję 9.5 lub nowszą, to nie robimy upgrade'u. I tak wszystko działa.
+
+#Instalacja wielostanowiskowa#
+
+- Na serwerze instalujemy Workgroup
+- Na stacjach roboczych instalujemy Client
+- Na serwerze trzeba aktywować (License Administratora). Każdy klient ma swój numer licencji, wydawany przez Sage bezpłatnie do Symfonii 2.0.
