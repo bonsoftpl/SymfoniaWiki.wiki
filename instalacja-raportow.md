@@ -24,9 +24,11 @@ Instrukcja na przykładzie Symfonii FK, w pozostałych jest analogicznie.
 
 Symfonia rozróżnia 2 typy raportów.
 
-- **Lokalne**: tylko dla danej firmy, więc umieszczane w bazie danych firmy. W FK lokalne raporty są tylko dla danego roku, każdy rok ma osobną bazę raportów (02LOKAL.DAT).
+- **Lokalne**: tylko dla danej firmy, więc umieszczane w bazie danych firmy. W FK lokalne raporty są tylko dla danego roku, każdy rok ma osobną bazę raportów (02LOKAL.DAT). W nagłówku pliku mają dopisek LOKAL.
 
-- **Globalne**: dotyczą wszystkich firm dla danej instalacji Symfonii. Baza raportów znajduje się w katalogu programu.
+- **Globalne**: dotyczą wszystkich firm dla danej instalacji Symfonii. Baza raportów znajduje się w katalogu programu. W nagłówku pliku mają dopisek SYSTEM.
+
+Raporty globalne i lokalne występują tylko w FK. Instalujemy zarówno jeden jak i drugi typ raportu tak samo, w sposób standardowy..
 
 ### ERP ###
 
