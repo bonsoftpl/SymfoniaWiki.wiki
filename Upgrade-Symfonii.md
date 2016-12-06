@@ -11,6 +11,7 @@ Opisana procedura dla programu FK, ale na pozostałych jest podobnie. Dla Kadr i
 - sprawdzenie w bazie klientów (na razie lokalnie u Jarka), czy są jakieś uwagi odnośnie środowiska klienta
 - instalka integracji (rzadko)
 - Symfonia 2.0 - czy wśród komputerów pod Symfonię nie ma XP albo 2003
+- czy będziemy mieć uprawnienia administrator? konieczne do instalacji Symfonii na stacjach roboczych
 
 ###Przebieg instalacji###
 
