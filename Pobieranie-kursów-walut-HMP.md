@@ -1,0 +1,1 @@
+Możliwe jest automatyczne pobieranie kursów walut ze strony NBP. Wchodzimy przez Sprzedaż, prawy przycisk, Import kursów... i ustawiamy stronę http://rss.nbp.pl/kursy/xml2/ . Kursy można podejrzeć w Ustawienia, Kursy walutowe.
