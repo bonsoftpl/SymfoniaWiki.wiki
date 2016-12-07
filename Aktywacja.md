@@ -29,4 +29,16 @@ Port, z którego korzysta serwer klucza sprzętowego, nie jest stały. Chyba że
 
 ## Znane problemy ##
 
-Serwer klucza sprzętowego może się nie uruchomić. Wtedy użytkownik musi mieć na pulpicie jakiś skrót do uruchomienia klucza. Klucz dostępny w oknie `services.msc`, nazwa usługi *Serwer Kluczy Sprzętowych*.
+- Serwer klucza sprzętowego może się nie uruchomić. Wtedy użytkownik musi mieć na pulpicie jakiś skrót do uruchomienia klucza. Klucz dostępny w oknie `services.msc`, nazwa usługi *Serwer Kluczy Sprzętowych*.
+
+- Zdarza się, że komunikacja z kluczem sprzętowym jest blokowana przez firewall.
+
+## Diagnostyka ##
+
+Jeżeli w rejestrze uruchomimy opcje logowania, to klucz sprzętowy tworzy logi. Osobno konfiguruje się to na kliencie, osobno na serwerze. Przeglądnięcie logów pozwala stwierdzić, co jest przyczyną niepowodzenia aktywacji bazy poprzez klucz sprzętowy.
+
+## Numery licencji ##
+
+Jeżeli program korzysta z klucza sprzętowego, to nie patrzy na numer licencji z bazy danych, tylko na numer licencji przypisany do danej instalacji programu. Czyli numer podany przy instalacji programu. Numer ten zapamiętuje się pliku `install.ini` w katalogu programu. A więc można go zmienić w razie potrzeby, poprzez edycję tego pliku.
+
+Numer licencji programu musi się zgadzać z numerem zapisanym w kluczu sprzętowym. Tylko wtedy możemy uzyskać wymarzony komunikat *Program korzysta z klucza sprzętowego* zamiast przykrego *Upłynął limit czasu* (komunikat z menu *Aktywacja / Informacja o aktywacji*.
