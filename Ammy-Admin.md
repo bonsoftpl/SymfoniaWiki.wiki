@@ -1,0 +1,3 @@
+- Ammyy Admin blokowany jest przez Chrome, więc do pobierania trzeba używać innych przeglądarek.
+- Nasza instalka Ammyy Admina dostępna jest po adresem `bonsoft.pl / aas`. Nie mogę tu wpisać bezpośredniego linka, bo google gotów zablokować tę stronę jako niebezpieczną. Dlatego klient musi ręcznie pisać ten adres z ukośnikiem.
+- Mamy też bezpośrednio program Ammyy Admin na łamańcu `/aa`.
