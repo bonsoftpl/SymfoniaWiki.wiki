@@ -8,4 +8,6 @@
 
 Pobieranie zaliczki na podatek dochodowy zmienia się w niewielkim stopniu. U większości pracowników należy pobierać 556,02 rocznie, czyli jak w 2016. Po przekroczeniu 85528 ulga się nie należy w ogóle.
 
+Art. 32 ust. 1e nowej ustawy pdof przewiduje możliwość złożenia przez pracownika oświadczenia, że jego dochody przekroczą pierwszy próg skali. Na podstawie tego oświadczenia należy wyzerować ulgę podatkową.
+
 Komplikacje natomiast występują przy rocznym obliczaniu podatku, bo ulga zmienia się płynnie w granicach od 0 do 1188.
