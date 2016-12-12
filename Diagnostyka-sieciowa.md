@@ -6,7 +6,7 @@ To sprawdzenie wykonujemy na serwerze.
 
 Wymaga uprawnień administratora (uruchomić `cmd` jako administrator). Warto jeszcze przekierować do pliku, to ułatwia analizę:
 
-`nestat -ab >porty.txt`
+`netstat -ab >porty.txt`
 `start porty.txt`
 
 Otrzymujemy takie coś:
