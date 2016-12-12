@@ -3,6 +3,7 @@
 2. Instalujemy jako usługa (service).
 3. Symfonia od wersji 2016.5 (Symfonia 2.0) wymaga zainstalowanego Pervasive-a.
 4. "License Administrator" z Pervasiva pozwala sprawdzić kiedy wygasa licencja.
+1. Pervasive Transactional (dostęp przez pliki, tak korzysta Symfonia) chodzi na porcie 3351, Relational (dostęp typu SQL) 1583.
 
 #Upgrade Pervasive'a#
 
