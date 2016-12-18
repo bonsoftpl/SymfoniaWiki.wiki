@@ -1,7 +1,7 @@
-Aby odkropkować dokument logujemy się przez przeglądarkę do Citrixa klienta pod adresem _77.252.66.69/Citrix/XenApp_
-
+Aby odkropkować dokument logujemy się przez przeglądarkę do Citrixa klienta pod adresem: _77.252.66.69/Citrix/XenApp_
 
 Podajemy login, hasło oraz domenę.
+
 Po zalogowaniu klikamy w aplikację handlu i uruchamiamy plik który się pobierze. 
 Do handlu logujemy się na konto _super_ z hasłem jednorazowym z zakładki "stare" (4 ostatnie znaki hasła)
 pamiętając o wybraniu dobrej firmy (takiej z której przyszło zgłoszenie)
