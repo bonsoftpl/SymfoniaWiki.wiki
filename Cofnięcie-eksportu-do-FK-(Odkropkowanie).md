@@ -23,4 +23,4 @@ W oknie które się otworzy odszukujemy wiersz _exp_fki_ i _zmieniamy jego wpis 
 Odszkujemy wiersz _exp_fk_ i sprawdzamy czy jej wartość to 0 (powinno przeskoczyć samo z 1 na 0 po zmianie wartości exp_fki). Zamykamy okno i wylogowujemy się z programu (nie robimy kopii).
 
 Odpisujemy na maila ze zgłoszeniem informując o wykonaniu zadanie oraz koszcie (20zł) 
-jednocześnie wysyłając go do wiadomości głównej księgowej (zazwyczaj mchmura@introl.pl) oraz na biuro@bonsotft.pl
+jednocześnie wysyłając go do wiadomości głównej księgowej oraz na biuro@bonsotft.pl
