@@ -1,4 +1,4 @@
-Aby odkropkować dokument logujemy się przez przeglądarkę do Citrixa klienta pod adresem: _77.252.66.69/Citrix/XenApp_
+Aby odkropkować dokument logujemy się przez przeglądarkę do Citrixa klienta pod adresem:
 
 Podajemy login, hasło oraz domenę.
 
