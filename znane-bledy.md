@@ -6,3 +6,5 @@
 
 
 - Błąd nr 30 : Plik nie jest bazą danych. Występuje podczas konwersji baz danych do nowszych wersji w HMP ( dotyczy starszych wersji ). Należy z katalogu głównego programu wykasować około 9 plików zaczynających się na literę "w".
+
+- Handel 2017: *Wartość indeksu: 0 przekracza dopuszczalny rozmiar* przy wydruku WZ. Dzieje się tak, jeżeli drukujemy WZ po raz pierwszy i plik ini zawiera niepoprawne ustawienia wydruku. Wystarczy raz wykonać wydruk z zaznaczonym haczykiem *Pokazuj ustawienia raportu*.
