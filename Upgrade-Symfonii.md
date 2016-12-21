@@ -10,8 +10,8 @@ Opisana procedura dla programu FK, ale na pozostałych jest podobnie. Dla Kadr i
 - być może aktualna wersja raportów do generowania przelewów ( ma być aktualna wersja, wgrywamy i konfigurujemy )
 - sprawdzenie w bazie klientów (na razie lokalnie u Jarka), czy są jakieś uwagi odnośnie środowiska klienta
 - instalka integracji (rzadko)
-- Symfonia 2.0 - czy wśród komputerów pod Symfonię nie ma XP albo 2003
-- czy będziemy mieć uprawnienia administrator? konieczne do instalacji Symfonii na stacjach roboczych ( wcześniej ustalić )
+- Symfonia 2.0 - czy wśród komputerów pod Symfonię nie ma XP albo 2003 ( wcześniej ustalić np. tel. )
+- czy będziemy mieć uprawnienia administrator? konieczne do instalacji Symfonii na stacjach roboczych ( wcześniej ustalić np. tel. )
 
 ###Przebieg instalacji###
 
@@ -37,14 +37,14 @@ Opisana procedura dla programu FK, ale na pozostałych jest podobnie. Dla Kadr i
 1. Konwersja baz danych, nie zawadzi jeszcze zrobić backupu z aplikacji tuż przez konwersją
 1. Instalacja na pozostałych stanowiskach
 1. Instalacja integracji na komputerach z niej korzystających - z integracji korzysta się bardzo rzadko i tak naprawdę zamiast integracji można zainstalować po prostu stanowisko FK. Integracja to dostęp do bazy FK z innego programu, np. Faktura.
-1. Test importu specjalnego
+1. Test importu specjalnego ( import dokumentów z innych programów np. z handlu )
 1. Wgranie raportów korygujących, czyli np. `bilank.scw` do FKP150c.
 1. Czy nie ma jakichś innych kroków instalacyjnych w katalogu instalacyjnym? Suplementy? Pliki do wgrania? Mamy już do każdej wersji dokumentację - [dodatkowe kroki instalacyjne](https://wiki.bonsoft.pl/Symfonia-dod-kroki-inst).
 1. Test deklaracji, np. VAT-7, sprawdzenie czy było coś dostosowane na starej wersji i musi tak samo działać na nowej
-1. Test edeklaracji - czy wchodzą do programu e-Deklaracje
-1. Sprawdzić, czy jest JPK send i działa.
+1. Test edeklaracji - czy wchodzą do programu e-Deklaracje ( instalka od Sage-a ).
+1. Sprawdzić, czy jest JPK send działa ( instalka od Sage-a ).
 1. Dostosowanie raportów niestandardowych do nowej wersji programu. Pliki sprzed procesu dostosowania do nowej wersji zapisujemy w podkatalogu raportów własnych, oznaczonego numerem poprzedniej wersji. Aktualne pliki będziemy mieli w katalogu raportów własnych.
-1. Test raportów własnych
+1. Test raportów własnych.
 1. Wykonanie kopii bezpieczeństwa, może być z aplikacji. Chodzi o to, żeby mieć przynajmniej jeden egzemplarz kopii z aktualnej wersji programu, na wypadek problemów z systemem zabezpieczeń (błąd 801).
 1. Przypomnienie, że jest _Pomoc / Aktualności_
 1. Zgłoszenie aktywacyjne rejestracja@symfonia.pl
