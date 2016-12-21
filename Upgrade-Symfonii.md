@@ -3,10 +3,10 @@ Opisana procedura dla programu FK, ale na pozostałych jest podobnie. Dla Kadr i
 ###Warunki wstępne###
 
 - numer seryjny klienta, dla wszystkich firm
-- dwarf
+- dwarf ( FK ma swoją wersję, HM swoją itd. )
 - instalka najnowsza na dany dzień
-- instalki pośrednie przy upgradzie ze starej wersji
-- raporty korygujące
+- instalki pośrednie przy upgradzie ze starej wersji ( HM, FK itd. )
+- raporty korygujące ( znajdują się w instalce programu, katalog raporty_bs, są tam 4 raporty )
 - być może aktualna wersja raportów do generowania przelewów
 - sprawdzenie w bazie klientów (na razie lokalnie u Jarka), czy są jakieś uwagi odnośnie środowiska klienta
 - instalka integracji (rzadko)
