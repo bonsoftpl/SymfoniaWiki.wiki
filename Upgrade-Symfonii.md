@@ -7,11 +7,11 @@ Opisana procedura dla programu FK, ale na pozostałych jest podobnie. Dla Kadr i
 - instalka najnowsza na dany dzień
 - instalki pośrednie przy upgradzie ze starej wersji ( HM, FK itd. )
 - raporty korygujące ( znajdują się w instalce programu, katalog raporty_bs, są tam 4 raporty )
-- być może aktualna wersja raportów do generowania przelewów
+- być może aktualna wersja raportów do generowania przelewów ( ma być aktualna wersja, wgrywamy i konfigurujemy )
 - sprawdzenie w bazie klientów (na razie lokalnie u Jarka), czy są jakieś uwagi odnośnie środowiska klienta
 - instalka integracji (rzadko)
 - Symfonia 2.0 - czy wśród komputerów pod Symfonię nie ma XP albo 2003
-- czy będziemy mieć uprawnienia administrator? konieczne do instalacji Symfonii na stacjach roboczych
+- czy będziemy mieć uprawnienia administrator? konieczne do instalacji Symfonii na stacjach roboczych ( wcześniej ustalić )
 
 ###Przebieg instalacji###
 
