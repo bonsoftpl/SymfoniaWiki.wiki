@@ -1,3 +1,5 @@
+# Rozliczanie wyciągów przez Excela
+
 Opisany tu jest sposób wykorzystania kilku raportów do FK i Handlu, które razem ułatwiają proces rozliczania wpłat od spedytorów.
 
 ## Uzyskanie numeru faktury na podstawie listu przewozowego
