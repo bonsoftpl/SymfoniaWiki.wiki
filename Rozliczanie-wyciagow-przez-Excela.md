@@ -10,4 +10,4 @@ Po zakończeniu wyszukiwania pokaże się okno z listą dokumentów, które paso
 
 ## Import PK do FK
 
-Wczytywanie dokumentów z Excela do FK możliwe jest dzięki raportowi _Import PK z Excela_. Uruchamia się go przez _Raporty / Własne_. Do tego raportu dołączona jest obszerna dokumentacja. W skrócie należy przygotować plik podobny do tego [przykładowego arkusza](https://github.com/bonsoftpl/SymfoniaWiki/blob/master/raporty/spedytor.xls) i wskazać go w raporcie.
+Wczytywanie dokumentów z Excela do FK możliwe jest dzięki raportowi _Import PK z Excela_. Uruchamia się go przez _Raporty / Własne_. Do tego raportu dołączona jest obszerna dokumentacja. W skrócie należy przygotować plik podobny do tego [przykładowego arkusza](https://github.com/bonsoftpl/SymfoniaWiki/blob/master/raporty/spedytor.xls?raw=true) i wskazać go w raporcie.
