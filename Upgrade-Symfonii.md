@@ -36,7 +36,7 @@ Opisana procedura dla programu FK, ale na pozostałych jest podobnie. Dla Kadr i
 1. Instalacja na pierwszym stanowisku
 1. Konwersja baz danych, nie zawadzi jeszcze zrobić backupu z aplikacji tuż przez konwersją
 1. Instalacja na pozostałych stanowiskach
-1. Instalacja integracji na komputerach z niej korzystających - z integracji korzysta się bardzo rzadko i tak naprawdę zamiast integracji można zainstalować po prostu stanowisko FK. Integracja to dostęp do bazy FK z innego programu, np. Faktura.
+1. Instalacja integracji na komputerach z niej korzystających - z integracji korzysta się bardzo rzadko i tak naprawdę zamiast integracji można zainstalować po prostu stanowisko FK. Integracja to dostęp do bazy FK z innego programu, np. Faktura, Analizy Finansowe.
 1. Test importu specjalnego ( import dokumentów z innych programów np. z handlu )
 1. Wgranie raportów korygujących, czyli np. `bilank.scw` do FKP150c.
 1. Czy nie ma jakichś innych kroków instalacyjnych w katalogu instalacyjnym? Suplementy? Pliki do wgrania? Mamy już do każdej wersji dokumentację - [dodatkowe kroki instalacyjne](https://wiki.bonsoft.pl/Symfonia-dod-kroki-inst).
