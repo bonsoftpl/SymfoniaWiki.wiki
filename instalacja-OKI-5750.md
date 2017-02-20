@@ -1,0 +1,1 @@
+Pobieramy sterownik drukarki PCL5 ze strony producenta, unzip do jakiegoś katalogu.Następnie panel sterowania - sprzęt i dżwięk - urządzenia i drukarki - dodaj drukarkę - drukarki nie ma na liście - np. dodaj drukarkę używając TCP/IP.
