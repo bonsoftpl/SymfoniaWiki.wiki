@@ -23,7 +23,6 @@ Jak przeszukiwać wiki? [[Szukaj]].
 - [[Emacs]].
 - [[Pervasive]].
 - [[muCommander]].
-- [[instalacja OKI 5750]].
 
 ###Specyficzne dla Bonsoft###
 
