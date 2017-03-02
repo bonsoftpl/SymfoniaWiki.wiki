@@ -17,6 +17,7 @@ Jak przeszukiwać wiki? [[Szukaj]].
 - [[Upgrade|upgrade-symfonii]]
 - [[Dostosowanie raportów własnych do nowej wersji|dostosowanie-raportow]]
 - [[Znane błędy|znane-bledy]]
+- [[Edycja pliku JPK]]
 
 ####Inne####
 
