@@ -8,7 +8,7 @@
 
 4. Po prawej na dole _Dokumenty tekstowe_ zmieniamy na _Wszystkie pliki_.
 
-4. Wyszukujemy lokalizację naszego pliku JPK.
+4. Wyszukujemy nasz plik JPK, _Otwórz_.
 
 5. Dokonujemy zmiany nazwy firmy i nr-u NIP. Dane te znajdują się w 2 linii od góry, mniej więcej po środku linii. Należy uważać aby zmienić tylko potrzebne dane.
 
