@@ -6,7 +6,9 @@ Opisana procedura dla programu FK, ale na pozostałych jest podobnie. Dla Kadr i
 - dwarf ( FK ma swoją wersję, HM swoją itd. )
 - instalka najnowsza na dany dzień
 - instalki pośrednie przy upgradzie ze starej wersji ( HM, FK itd. )
-- raporty korygujące ( znajdują się w instalce programu, katalog raporty_bs, są tam 4 raporty )
+- FK: raporty korygujące ( znajdują się w instalce programu, katalog raporty_bs, są tam 4 raporty )
+- KD: raporty korygujące do danej wersji - `V:\pub\pendrive\raporty.kd`
+- KD: https://wiki.bonsoft.pl/Upgrade-kdp#Kroki_przed_um.C3.B3wieniem_wizyty
 - być może aktualna wersja raportów do generowania przelewów ( ma być aktualna wersja, wgrywamy i konfigurujemy )
 - sprawdzenie w bazie klientów (na razie lokalnie u Jarka), czy są jakieś uwagi odnośnie środowiska klienta
 - instalka integracji (rzadko)
@@ -14,6 +16,8 @@ Opisana procedura dla programu FK, ale na pozostałych jest podobnie. Dla Kadr i
 - czy będziemy mieć uprawnienia administrator? konieczne do instalacji Symfonii na stacjach roboczych ( wcześniej ustalić np. tel. )
 
 ###Przebieg instalacji###
+
+#### Kroki przed konwersją ####
 
 1. Kopia bezpieczeństwa z poziomu aplikacji. To ważne z jeszcze jednego powodu: upewni nas, że pliki nie są zablokowane.
 1. Kopia katalogu programu i katalogów danych (wszystkie firmy)
@@ -33,7 +37,11 @@ Opisana procedura dla programu FK, ale na pozostałych jest podobnie. Dla Kadr i
       `bonsoft.ini`
       (ewentualnie) `install.ini`
       inne, jeżeli zobaczmy coś niestandardowego
+1. KD: https://wiki.bonsoft.pl/Upgrade-kdp#Kroki_przed_konwersj.C4.85
 1. Instalacja na pierwszym stanowisku
+
+#### Kroki po konwersji ####
+
 1. Konwersja baz danych, nie zawadzi jeszcze zrobić backupu z aplikacji tuż przez konwersją
 1. Instalacja na pozostałych stanowiskach
 1. Instalacja integracji na komputerach z niej korzystających - z integracji korzysta się bardzo rzadko i tak naprawdę zamiast integracji można zainstalować po prostu stanowisko FK. Integracja to dostęp do bazy FK z innego programu, np. Faktura, Analizy Finansowe.
