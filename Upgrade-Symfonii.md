@@ -1,6 +1,6 @@
 Opisana procedura dla programu FK, ale na pozostałych jest podobnie. Dla Kadr i Płac niektóre fragmenty są bardziej rozbudowane.
 
-###Warunki wstępne###
+### Warunki wstępne ###
 
 - numer seryjny klienta, dla wszystkich firm
 - dwarf ( FK ma swoją wersję, HM swoją itd. )
@@ -15,7 +15,7 @@ Opisana procedura dla programu FK, ale na pozostałych jest podobnie. Dla Kadr i
 - Symfonia 2.0 - czy wśród komputerów pod Symfonię nie ma XP albo 2003 ( wcześniej ustalić np. tel. )
 - czy będziemy mieć uprawnienia administrator? konieczne do instalacji Symfonii na stacjach roboczych ( wcześniej ustalić np. tel. )
 
-###Przebieg instalacji###
+### Przebieg instalacji ###
 
 #### Kroki przed konwersją ####
 
@@ -52,6 +52,7 @@ Opisana procedura dla programu FK, ale na pozostałych jest podobnie. Dla Kadr i
 1. Test edeklaracji - czy wchodzą do programu e-Deklaracje ( instalka od Sage-a ).
 1. Sprawdzić, czy jest JPK send działa ( instalka od Sage-a ).
 1. Dostosowanie raportów niestandardowych do nowej wersji programu. Pliki sprzed procesu dostosowania do nowej wersji zapisujemy w podkatalogu raportów własnych, oznaczonego numerem poprzedniej wersji. Aktualne pliki będziemy mieli w katalogu raportów własnych.
+    * Raporty komercyjne, seryjne, aktualizujemy. Mamy je na serwerze w katalogu `V:\pub\R\kom`.
 1. Test raportów własnych.
 1. Wykonanie kopii bezpieczeństwa, może być z aplikacji. Chodzi o to, żeby mieć przynajmniej jeden egzemplarz kopii z aktualnej wersji programu, na wypadek problemów z systemem zabezpieczeń (błąd 801).
 1. Przypomnienie, że jest _Pomoc / Aktualności_
