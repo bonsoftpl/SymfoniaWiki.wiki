@@ -1,10 +1,10 @@
 Do operacji na aktywacjach służy menu *Aktywacja*. Niektóre opcje aktywne są tylko dla admina. A niektóre opcje przez błąd w programie staja się widoczne dopiero po otwarciu jakiegoś okna w programie, np. okna *Pracownicy*.
 
-#Symfonia#
+# Symfonia #
 
 Wygenerowaną kartę rejestracyjną wysyła się na adres rejestracja@symfonia.pl. Na ten adres wysyła się wszystkie karty aktywacyjna w standardowej automatycznej procedurze. Również ze Startu i z ERPa.
 
-#Start#
+# Start #
 
 Po zainstalowaniu nowego programu Start mamy normalny czas (chyba 30 dni) na dokonanie aktywacji. Robimy to standardowo, jak w Symfonii. Różnica jest taka, otrzymany kod aktywacji nie jest bezterminowy, a tylko przedłuża program o 365 dni. Tak więc po upływie 365 dni trzeba ponownie go aktywować.
 
@@ -29,7 +29,7 @@ Port, z którego korzysta serwer klucza sprzętowego, nie jest stały. Chyba że
 
 ## Znane problemy ##
 
-- Serwer klucza sprzętowego może się nie uruchomić. Wtedy użytkownik musi mieć na pulpicie jakiś skrót do uruchomienia klucza. Klucz dostępny w oknie `services.msc`, nazwa usługi *Serwer Kluczy Sprzętowych*.
+- Serwer klucza sprzętowego może się nie uruchomić. Wtedy użytkownik musi mieć na pulpicie jakiś skrót do uruchomienia klucza, najczęściej musi go _uruchamiać jako administrator_. Klucz dostępny w oknie `services.msc`, nazwa usługi *Serwer Kluczy Sprzętowych*.
 
 - Zdarza się, że komunikacja z kluczem sprzętowym jest blokowana przez firewall.
 
