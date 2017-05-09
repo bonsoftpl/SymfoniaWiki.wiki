@@ -4,11 +4,11 @@ Wiki powstała jako materiały firmy Bonsoft, ale zachęcam do korzystania i wsp
 
 Jak przeszukiwać wiki? [[Szukaj]].
 
-##Lista artykułów##
+## Lista artykułów ##
 
-###Merytoryczne###
+### Merytoryczne ###
 
-####Symfonia####
+#### Symfonia ####
 
 - [[Aktywacja]]
 - [[Instalacja raportów|instalacja raportow]].
@@ -19,18 +19,18 @@ Jak przeszukiwać wiki? [[Szukaj]].
 - [[Znane błędy|znane-bledy]]
 - [[Edycja pliku JPK]]
 
-####Inne####
+#### Inne ####
 
 - [[Emacs]].
 - [[Pervasive]].
 - [[muCommander]].
 
-###Specyficzne dla Bonsoft###
+### Specyficzne dla Bonsoft ###
 
 - [[Raporty na serwerze]]
 - [[Wystawianie faktur]]
 
-###Obsługa wiki###
+### Obsługa wiki ###
 - [[Linki|linki-wiki]]
 - [[Szukaj]] - jak przeszukiwać wiki.
 - [[Wstawianie obrazków|wstawianie-obrazkow]]
