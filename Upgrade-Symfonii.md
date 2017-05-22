@@ -17,7 +17,8 @@ Opisana procedura dla programu FK, ale na pozostałych jest podobnie. Dla Kadr i
 
 ### Przebieg instalacji ###
 
-#### Kroki przed konwersją ####
+#### Kroki przed konwersją #### 
+( W przypadku Symfonii ERP należy przeczytać : https://github.com/bonsoftpl/SymfoniaWiki/wiki/Upgrate-ERP-KD )
 
 1. Kopia bezpieczeństwa z poziomu aplikacji. To ważne z jeszcze jednego powodu: upewni nas, że pliki nie są zablokowane.
 1. Kopia katalogu programu i katalogów danych (wszystkie firmy)
