@@ -1,0 +1,1 @@
+* 1.Backup bazy danych aktualnie używanej wersji programu. Z poziomu Microsoft SQL Server Management Studio.* * 
