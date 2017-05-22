@@ -1,6 +1,7 @@
-* Backup bazy danych aktualnie używanej wersji programu. Z poziomu Microsoft SQL Server Management Studio.* * 
-* Restore Database ale z inną nazwa.
+* Backup bazy danych aktualnie używanej wersji programu. Z poziomu Microsoft SQL Server Management Studio.
+* Restore Database ale z inną nazwą (Nazwa_160b) - 160b pochodzi od starej wersji programu.
 * Instalacja wersji pośredniej/nich ERP (w odpowiedni sposób).
 * Instalacja wersji najnowszej (w odpowiedni sposób).
-* Dołączenie bazy z nową nazwą do pośredniej wersji programu i konwersja bazy. 
+* Dołączenie pierwotnej bazy (Nazwa) do pośredniej wersji programu i konwersja bazy. 
 * Dołączenie przekonwertowanej bazy do najnowszej wersji programu i konwersja bazy.
+* Pozostaje możliwość otwierania bazy danych firmy (Nazwa_160b) ze starej wersji programu.
