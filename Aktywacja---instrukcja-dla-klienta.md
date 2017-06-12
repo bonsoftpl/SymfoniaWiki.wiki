@@ -1,4 +1,4 @@
-Instrukcja do aktywacji programu EDK ( E-deklaracje ):  
+## 1. Instrukcja do aktywacji programu EDK ( E-deklaracje ) :  
 
 Górny prawy róg - naciskamy "Aktywacja", rozwija się okienko w którym ponownie naciskamy "Aktywacja",  
 następnie "Wprowadź kod aktywacji", OK.  
