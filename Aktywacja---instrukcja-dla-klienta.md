@@ -7,4 +7,4 @@ W "Aktywacja" "Informacja o aktywacji" powinna pojawić się informacja, że pro
   
 ### 2. Instrukcja aktywacji programu EDS ( E-dokumenty ) : 
 
-Górny lewy róg - naciskamy "Aktywacja" "Licencje" - otwiera się okienko, klikamy "Aktywuj", wklejamy numer Aktywacji, OK.
+Górny lewy róg - naciskamy "Aktywacja" "Licencje" - otwiera się okienko, klikamy "Aktywuj", wklejamy numer Aktywacji, OK .
