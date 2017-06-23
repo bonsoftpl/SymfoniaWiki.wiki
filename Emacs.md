@@ -1,4 +1,4 @@
-#Emacs - przydatne informacje#
+# Emacs - przydatne informacje #
 
 **Używana notacja**
 
@@ -7,20 +7,20 @@
 - C-x - Ctrl + x
 - C-x 3 - najpierw C-x, potem 3
 
-##Spis treści##
+## Spis treści ##
 
 - [Standardowy Emacs](#standardowy-emacs)
 - [ediff-buffers](#ediff-buffers)
 - [Obsługa schowka](#obsługa-schowka-clipboard)
 - [Nasza konfiguracja](#nasza-konfiguracja)
 
-##Instalacja##
+## Instalacja ##
 
 - Zainstalować gnuwin32 grep i diffutils do tego samego katalogu co emacs (czyli `C:\programy\emacs`, nie `GnuWin32`!). Wtedy będzie działać polecenie grep w emacsie.
 
-##Standardowy Emacs##
+## Standardowy Emacs ##
 
-###Skróty klawiaturowe###
+### Skróty klawiaturowe ###
 
 - C-x C-F - otwarcie pliku
 - C-x C-s - zapisanie pliku
@@ -34,8 +34,10 @@
 - C-s - wyszukiwanie
 - M-S-5 - interaktywna zamiana ciągu znaków (później `y` zamiana, `n` następne bez zamiany, `!` zamiana wszystkich).
 - C-g - anulowanie, czyli zamiast naciskać ESC najlepiej C-g parę razy do skutku
+- `C-u C-SPC` powrót do poprzedniego miejsca edycji w ramach bieżącego pliku
+- `C-x C-SPC pop-global-mark` wraca do poprzedniego miejsca edycji (w wielu plikach)
 
-###Polecenia z M-x###
+### Polecenia z M-x ###
 
 - `auto-revert-mode` - automatyczne odświeżanie pliku, np. pliku z wyeksportowanymi danymi
 - `ediff-buffers` - porównanie 2 plików. Najlepiej, żeby były oba otwarte w trybie 2-okienkowym, wtedy wystarczy 2 razy enter i porównają się właśnie te 2 pliki
@@ -43,7 +45,7 @@
 - Najpierw wpisujemy `grep` i `enter` potem wyszukiwany ciąg pauza `*`
 - `switch-to-messages-buffer` - przejście do okna komunikatów. W oknie komunikatów znajdziemy czasem wyniki poleceń, które wykonywaliśmy. W naszej konfiguracji `C-c m`.
 
-###ediff-buffers###
+### ediff-buffers ###
 
 Polecenie `ediff-buffers` to właśnie rzecz, dla której warto używać Emacsa. Dodaje ono nowe skróty klawiaturowe. Skróty są aktywne, gdy aktywne jest to małe okienko *Type ? for help*. Rzeczywiście informacje o tych skrótach można uzyskać naciskając `?`.
 
@@ -56,7 +58,7 @@ Polecenie `ediff-buffers` to właśnie rzecz, dla której warto używać Emacsa.
 Polecenie `ediff-buffers` wymaga, by emacs miał dostęp do programu `diff` z pakietu *GnuWin32*. 
 Najprościej osiągnąć to wypakowując/instalując *GnuWin32 diff* do tego samego katalogu, co emacs.
 
-##Nasza konfiguracja##
+## Nasza konfiguracja ##
 
 Konfiguracja jest w pliku [init.el](https://github.com/bonsoftpl/SymfoniaWiki/blob/master/emacs/init.el). Plik ten należy wgrać do katalogu `%appdata%\.emacs.d` i zrestartować emacsa. Być może będzie pokazywał jakieś błędy, będę je musiał poprawić.
 
@@ -68,6 +70,6 @@ Konfiguracja jest w pliku [init.el](https://github.com/bonsoftpl/SymfoniaWiki/bl
 
 Kompletna lista skrótów klawiaturowych naszej konfiguracji jest w pliku `init.el` w części *key bindings*.
 
-##Obsługa schowka (clipboard)##
+## Obsługa schowka (clipboard) ##
 
 Zupełnie inaczej niż w normalnych edytorach. Strzałki z shiftem nie działają. Na początku zaznaczenia naciskamy `C-space`. Potem chodzimy kursorem w dowolny sposób - po znaku, po linii, wyszukujemy - a zaznaczenie się rozszerza. Gdy mam zaznaczone to, co chcemy skopiować, naciskamy: `M-w` - skopiuj lub `C-w` - wytnij. Wklejanie: `C-y`. Być może bez *naszej konfiguracji* te klawisze działają jakoś inaczej.
