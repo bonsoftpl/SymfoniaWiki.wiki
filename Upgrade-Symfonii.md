@@ -25,7 +25,7 @@ Opisana procedura dla programu FK, ale na pozostałych jest podobnie. Dla Kadr i
 1. Sprawdzamy, jakie raporty niestandardowe - osobno lokalne (wybrać bieżący rok!), osobno globalne. Sugerowane zapisanie wszystkich tych plików w katalogu raportów własnych. Zakładamy, że pliki w katalogu raportów własnych mogą nie być aktualne, dlatego warto je zapisać tuż przed instalacją.
 1. Poszukać pliku z informacjami o konfiguracji specyficznej dla klienta
 1. Jeżeli wymagana jest wersja pośrednia, to instalujemy takie wersje gdzieś z boku:
-1. 2008 2009.1 2010 2010.1 111 20a 130a 131c 131e 140d 150c 160a 270e
+1. 2008 2009.1 2010 2010.1 111 120a 130a 131c 131e 140d 150c 160a 270e
 1. Alternatywnie robimy konwersję na laptopie, ale trzeba pamiętać, że kopia bezpieczeństwa z programu Symfonia nie zawsze zawiera komplet plików. Trzeba więc mieć pełną kopię katalogu.
 1. Czyścimy katalog instalacyjny FK:
     - usuwamy katalog `demo_fk`
