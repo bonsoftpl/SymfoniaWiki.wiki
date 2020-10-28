@@ -13,6 +13,7 @@ Jak przeszukiwać wiki? [[Szukaj]].
 - [[Aktywacja]]
 - [[Aktywacja - instrukcja dla klienta]]
 - [[Instalacja raportów|instalacja raportow]].
+- [[Instalacja raportów FK 50c|instalacja-raportow-50c]].
 - [[Katalog firmy|Katalog-firmy]].
 - [[Kopia bezpieczeństwa, kopiowanie danych|kopia-bezpieczenstwa]].
 - [[Upgrade|upgrade-symfonii]]
