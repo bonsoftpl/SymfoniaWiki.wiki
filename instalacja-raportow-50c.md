@@ -9,4 +9,6 @@
 4. Po pojawieniu się okienka "Podaj pełną ścieżkę..." należy wprowadzić nazwę katalogu, do którego wypakowano raporty.
 ![ścieżka raportów](https://raw.githubusercontent.com/bonsoftpl/SymfoniaWiki/master/images/sciezka_raportow_50c.png)
 
+1. OK.
+
 1. Pojawi się wydruk informujący o dodaniu nowych raportów. Raporty są gotowe do użycia w odpowiednich okienkach programu.
